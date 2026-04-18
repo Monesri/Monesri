@@ -1,16 +1,41 @@
-## Hi there 👋
+# 👋 Hi, I'm Monesri
 
-<!--
-**Monesri/Monesri** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+👩‍💻 Computer Science Engineering Student
+🎯 Aspiring Software Developer
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 About Me
+
+* Passionate about software development
+* Strong focus on Data Structures and Algorithms
+* Actively improving problem-solving skills
+* Consistent learner
+
+---
+
+## 🛠️ Skills
+
+* 💻 Java
+* 🗄️ SQL
+* 📊 Data Structures & Algorithms
+* 🔧 Git & GitHub
+
+---
+
+## 📊 Coding Practice
+
+* Active on LeetCode
+* Regularly solving DSA problems
+
+---
+
+## 📫 Connect With Me
+
+* 📧 Email: monesri846@gmail.com
+* 💼 LinkedIn: https://www.linkedin.com/in/monesri-sl/
+* 💻 LeetCode: https://leetcode.com/u/monesri/
+
+---
+
+⭐️ *Always learning and improving*
