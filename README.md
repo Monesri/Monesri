@@ -16,7 +16,12 @@
 
 ## 🛠️ Skills
 
-* 💻 Java
+* 💻 Java 
+
+<img src="https://img.icons8.com/color/48/java-coffee-cup-logo--v1.png" width="40"/>
+<img src="https://img.icons8.com/fluency/48/database.png" width="40"/>
+<img src="https://img.icons8.com/color/48/source-code.png" width="40"/>
+<img src="https://img.icons8.com/color/48/github.png" width="40"/>
 * 🗄️ SQL
 * 📊 Data Structures & Algorithms
 * 🔧 Git & GitHub
